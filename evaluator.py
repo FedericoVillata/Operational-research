@@ -3,7 +3,7 @@ import json
 import numpy as np
 import pandas as pd
 
-instance_name = 'dummy_problem'
+instance_name = 'very_big_very_instance'
 
 folder_path = os.path.join('.', 'data', f'{instance_name}')
 
